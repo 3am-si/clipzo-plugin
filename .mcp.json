@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "clipzo": { "type": "http", "url": "https://app.clipzo.studio/mcp" }
+  }
+}

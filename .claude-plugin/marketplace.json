@@ -1,0 +1,16 @@
+{
+  "name": "clipzo",
+  "owner": {
+    "name": "CLIPZO",
+    "email": "support@clipzo.studio"
+  },
+  "description": "CLIPZO: 52 video styles for Shorts, Reels and TikTok, made by your agent on your own computer.",
+  "plugins": [
+    {
+      "name": "clipzo",
+      "source": "./",
+      "description": "52 video styles for Shorts, Reels and TikTok, made by your agent on your own computer.",
+      "category": "productivity"
+    }
+  ]
+}

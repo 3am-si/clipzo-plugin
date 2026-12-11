@@ -1,0 +1,9 @@
+{
+  "name": "clipzo",
+  "version": "0.3.0",
+  "description": "52 video styles for Shorts, Reels and TikTok, made by your agent on your own computer.",
+  "mcpServers": {
+    "clipzo": { "httpUrl": "https://app.clipzo.studio/mcp" }
+  },
+  "contextFileName": "GEMINI.md"
+}

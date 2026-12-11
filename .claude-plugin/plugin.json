@@ -1,0 +1,17 @@
+{
+  "name": "clipzo",
+  "displayName": "CLIPZO",
+  "version": "0.3.0",
+  "description": "52 video styles for Shorts, Reels and TikTok. Your agent writes, animates and renders them on your own computer.",
+  "author": { "name": "CLIPZO", "email": "support@clipzo.studio", "url": "https://clipzo.studio" },
+  "homepage": "https://clipzo.studio",
+  "repository": "https://github.com/3am-si/clipzo-plugin",
+  "license": "MIT",
+  "keywords": ["video", "shorts", "reels", "tiktok", "animation", "motion-graphics"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://clipzo.studio",
+  "supportUrl": "https://clipzo.studio/legal/",
+  "privacyPolicyUrl": "https://clipzo.studio/privacy/",
+  "termsOfServiceUrl": "https://clipzo.studio/terms/",
+  "network": { "hosts": ["app.clipzo.studio", "clerk.clipzo.studio", "clipzo-skills-931228356602.s3-accelerate.amazonaws.com"] }
+}
