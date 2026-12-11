@@ -39,4 +39,10 @@ header. It's listed in the [MCP Registry](https://registry.modelcontextprotocol.
 - `skills/clipzo/`: tells your agent where the styles are and how to pick one
 - `gemini-extension.json` and `GEMINI.md`: the same for Gemini CLI
 
+## Licence
+
+The files in this repository (the manifests, connector configuration and skill pointer) are MIT licensed; see
+[LICENSE](LICENSE). The CLIPZO styles and the CLIPZO service are sold separately under the
+[CLIPZO Terms](https://clipzo.studio/terms/).
+
 Support: support@clipzo.studio · [Terms](https://clipzo.studio/terms/) · [Privacy](https://clipzo.studio/privacy/)
